@@ -7,5 +7,4 @@ framework module IrLib {
 
 module IrLib.Swift {
   header "IrLib-Swift.h"
-  requires objc
 }

@@ -8,9 +8,6 @@
 
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
-#import <Realm/Realm.h>
-
-@class RLMObject;
 
 __attribute__((deprecated("Use IRInteractManager from IrLibSwift instead of this class")))
 @interface IrView : NSObject
